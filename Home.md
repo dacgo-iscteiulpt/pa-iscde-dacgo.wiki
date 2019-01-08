@@ -9,8 +9,6 @@ One of the plug-in projects uses services from the CodeGenerator component.
 
 There's also a listener for a UML service, when you click on a UML box that represents a class, the OutlineComponent will analyze and display that class.
 
-***
-
 If you want to develop a plug-in component for the Outline, all you have to do is create an extension to the "pa.iscde.outline.actions" extension point, and create a class that implements the interface OutlineAction.
 
 # OutlineAction
@@ -31,8 +29,6 @@ You are given:
 An outline element reprents a root node on the outline tree, this means it is either a class, an interface, or an enum.
 The implementation of this model can be found under "outline.extensibility.models".
 
-
-***
 
 # CustomImageMap
 
