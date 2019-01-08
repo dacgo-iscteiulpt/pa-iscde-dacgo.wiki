@@ -18,12 +18,12 @@ If you implement this interface you'll have to implement one method:
 
 If you create an OutlineAction extension, the OutlineView will create a clickable button that will run what you implement.
 You are given:
-* @param area, represents the outline components base composite.
-* @param filePath, is the currently selected file that is open in java editor.
-* @param selectedAttributes, is a list that contains all selected attributes in the outline tree, they are strings that take the form "VarType varName".
-* @param selectedMethods, is a list that contains all selected methods in the outline tree, they are strings that take the form "ReturnType methodName(paramType1, paramType2)".
-* @param selectedElements, is a list that contains all selected elements in the outline tree.
-* @param allElements, is a list of OutlineElement that contains all elements in the outline tree.
+* **area**, represents the outline components base composite.
+* **filePath**, is the currently selected file that is open in java editor.
+* **selectedAttributes**, is a list that contains all selected attributes in the outline tree, they are strings that take the form "VarType varName".
+* **selectedMethods**, is a list that contains all selected methods in the outline tree, they are strings that take the form "ReturnType methodName(paramType1, paramType2)".
+* **selectedElements**, is a list that contains all selected elements in the outline tree.
+* **allElements**, is a list of OutlineElement that contains all elements in the outline tree.
 
 ## OutlineElement
 An outline element reprents a root node on the outline tree, this means it is either a class, an interface, or an enum.
