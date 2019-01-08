@@ -25,7 +25,7 @@ You are given:
 * @param selectedElements, is a list that contains all selected elements in the outline tree.
 * @param allElements, is a list of OutlineElement that contains all elements in the outline tree.
 
-# OutlineElement
+## OutlineElement
 An outline element reprents a root node on the outline tree, this means it is either a class, an interface, or an enum.
 The implementation of this model can be found under "outline.extensibility.models".
 
